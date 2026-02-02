@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Dados sensíveis (não versionados por privacidade)
+dados/brutos/*_identificavel.csv
+dados/brutos/*_nao_anonimizado.csv
+*_backup.csv
+*_original.csv
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# R (se usar)
+.Rhistory
+.RData
+.Rproj.user
+
+# SPSS
+*.sav
+*.zsav
+
+# Excel temporários
+~$*.xlsx
+~$*.xls
+
+# Figuras em alta resolução (versões grandes)
+figuras/originais/
+figuras/raw/
+
+# Credenciais e configurações locais
+.env
+.env.local
+config_local.py
+secrets.json
+
+# Outputs temporários de análises
+analise/outputs_temp/
+analise/cache/
+
+# Documentos de trabalho
+docs/rascunhos/
+docs/versoes_antigas/
+
+# Mantém estrutura de pastas vazias
+!dados/brutos/.gitkeep
+!dados/tratados/.gitkeep
+!figuras/.gitkeep

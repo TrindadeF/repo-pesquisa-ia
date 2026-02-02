@@ -1,0 +1,283 @@
+# QUESTIONÁRIO: PERCEPÇÃO SOCIAL SOBRE INTELIGÊNCIA ARTIFICIAL
+
+## TERMO DE CONSENTIMENTO
+
+Antes de iniciar, por favor leia atentamente o Termo de Consentimento Livre e Esclarecido.
+
+☐ Li e concordo com o TCLE. Aceito participar voluntariamente desta pesquisa.
+
+---
+
+## BLOCO 1: PERFIL SOCIODEMOGRÁFICO
+
+### 1. Qual é a sua faixa etária?
+( ) 18-24 anos
+( ) 25-34 anos
+( ) 35-44 anos
+( ) 45-54 anos
+( ) 55 anos ou mais
+
+### 2. Com qual gênero você se identifica?
+[Resposta aberta]
+
+### 3. Em qual estado você reside?
+[Lista suspensa com todos os estados brasileiros + opção "Exterior"]
+
+### 4. Qual é o seu vínculo institucional principal?
+( ) Estudante de graduação
+( ) Estudante de pós-graduação (mestrado/doutorado)
+( ) Docente/Professor(a)
+( ) Profissional (mercado de trabalho)
+( ) Desempregado(a)
+( ) Aposentado(a)
+( ) Outro: _______________
+
+### 5. Qual é a sua principal área de formação/atuação?
+( ) Ciências Exatas e Tecnologia (Engenharia, Computação, Matemática, Física, etc.)
+( ) Ciências Humanas e Sociais (Direito, Psicologia, Sociologia, Filosofia, etc.)
+( ) Ciências Biológicas e da Natureza (Biologia, Química, Geociências, etc.)
+( ) Ciências da Saúde (Medicina, Enfermagem, Farmácia, etc.)
+( ) Artes e Design (Artes Visuais, Música, Design, Arquitetura, etc.)
+( ) Multidisciplinar
+( ) Sem formação superior
+( ) Outra: _______________
+
+### 6. Qual é o seu maior nível de escolaridade completo?
+( ) Ensino médio completo
+( ) Ensino superior incompleto
+( ) Ensino superior completo
+( ) Pós-graduação lato sensu (especialização/MBA)
+( ) Mestrado
+( ) Doutorado
+( ) Pós-doutorado
+
+---
+
+## BLOCO 2: USO DE TECNOLOGIAS DE INTELIGÊNCIA ARTIFICIAL
+
+**Instruções:** Para cada tecnologia abaixo, indique com que frequência você a utiliza.
+
+**Escala:**
+- Nunca
+- Raramente (menos de 1x por mês)
+- Ocasionalmente (1-3x por mês)
+- Frequentemente (várias vezes por semana)
+- Diariamente
+
+### 7. Assistentes virtuais (Siri, Alexa, Google Assistant)
+( ) Nunca  ( ) Raramente  ( ) Ocasionalmente  ( ) Frequentemente  ( ) Diariamente
+
+### 8. Chatbots e modelos de linguagem (ChatGPT, Claude, Gemini, Copilot)
+( ) Nunca  ( ) Raramente  ( ) Ocasionalmente  ( ) Frequentemente  ( ) Diariamente
+
+### 9. Sistemas de recomendação (Netflix, Spotify, YouTube, Amazon)
+( ) Nunca  ( ) Raramente  ( ) Ocasionalmente  ( ) Frequentemente  ( ) Diariamente
+
+### 10. Reconhecimento facial (desbloqueio de celular, apps de fotografia)
+( ) Nunca  ( ) Raramente  ( ) Ocasionalmente  ( ) Frequentemente  ( ) Diariamente
+
+### 11. Tradução automática (Google Translate, DeepL)
+( ) Nunca  ( ) Raramente  ( ) Ocasionalmente  ( ) Frequentemente  ( ) Diariamente
+
+### 12. Filtros e correções automáticas (corretor ortográfico, filtros de foto)
+( ) Nunca  ( ) Raramente  ( ) Ocasionalmente  ( ) Frequentemente  ( ) Diariamente
+
+---
+
+## BLOCO 3: CONFIANÇA EM DECISÕES AUTOMATIZADAS
+
+**Instruções:** Para cada situação abaixo, indique o seu nível de confiança em decisões tomadas por sistemas de IA.
+
+**Escala:**
+1 = Nenhuma confiança
+2 = Pouca confiança
+3 = Confiança moderada
+4 = Muita confiança
+5 = Total confiança
+
+### 13. Recomendações de conteúdo educacional personalizadas por IA
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 14. Avaliação automatizada de trabalhos e provas acadêmicas
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 15. Sistemas de recrutamento e seleção de candidatos baseados em IA
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 16. Diagnósticos médicos auxiliados por IA
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 17. Decisões judiciais baseadas em algoritmos de IA
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 18. Sistemas de crédito e scoring financeiro
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 19. Moderação automática de conteúdo em redes sociais
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+---
+
+## BLOCO 4: PERCEPÇÕES SOBRE BENEFÍCIOS E RISCOS
+
+**Instruções:** Indique o quanto você concorda ou discorda de cada afirmação abaixo.
+
+**Escala:**
+1 = Discordo totalmente
+2 = Discordo parcialmente
+3 = Neutro/Indeciso
+4 = Concordo parcialmente
+5 = Concordo totalmente
+
+### 20. A IA tornará a educação mais acessível e personalizada
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 21. A IA substituirá muitos empregos nos próximos 10 anos
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 22. A IA pode tomar decisões mais imparciais que humanos
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 23. Preocupo-me com a privacidade dos meus dados em sistemas de IA
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 24. A IA representa uma ameaça existencial à humanidade
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 25. Os benefícios da IA superam seus riscos
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 26. A IA deveria ser mais regulamentada pelos governos
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+### 27. Confio que empresas usam IA de forma ética e responsável
+( ) 1  ( ) 2  ( ) 3  ( ) 4  ( ) 5
+
+---
+
+## BLOCO 5: CONHECIMENTO SOBRE QUESTÕES CRÍTICAS
+
+**Instruções:** Responda Verdadeiro (V) ou Falso (F) para cada afirmação.
+
+### 28. Inteligência Artificial é um sistema computacional capaz de aprender com dados
+( ) Verdadeiro  ( ) Falso
+
+### 29. Sistemas de IA podem reproduzir preconceitos existentes nos dados com que foram treinados
+( ) Verdadeiro  ( ) Falso
+
+### 30. Os dados que forneço a aplicativos são sempre protegidos e não podem ser compartilhados
+( ) Verdadeiro  ( ) Falso
+
+### 31. "Deepfakes" são vídeos ou áudios manipulados usando IA para fazer pessoas parecerem dizer coisas que nunca disseram
+( ) Verdadeiro  ( ) Falso
+
+### 32. É sempre possível saber exatamente como uma IA tomou determinada decisão
+( ) Verdadeiro  ( ) Falso
+
+### 33. A LGPD (Lei Geral de Proteção de Dados) regulamenta o uso de dados pessoais no Brasil
+( ) Verdadeiro  ( ) Falso
+
+**Questões de múltipla escolha:**
+
+### 34. Qual dos seguintes é um exemplo real de viés algorítmico?
+( ) Um sistema de reconhecimento facial que tem maior taxa de erro para pessoas negras
+( ) Um algoritmo que funciona mais rápido em computadores mais potentes
+( ) Um chatbot que responde em vários idiomas
+( ) Um sistema de recomendação que sugere produtos relacionados
+
+### 35. O que significa "caixa preta" (black box) em IA?
+( ) Um tipo de hardware usado para treinar IA
+( ) A dificuldade de entender como o sistema chegou a determinada decisão
+( ) Um sistema de segurança para proteger dados
+( ) Uma ferramenta para criar deepfakes
+
+### 36. Como sistemas de IA aprendem?
+( ) São programados manualmente para cada situação
+( ) Analisam padrões em grandes volumes de dados
+( ) Copiam comportamentos de outros sistemas
+( ) São telepáticos e leem mentes
+
+### 37. O que é necessário para que a IA seja usada de forma justa e transparente?
+( ) Apenas ter tecnologia avançada
+( ) Governança, regulamentação e auditoria independente
+( ) Deixar as empresas de tecnologia decidirem sozinhas
+( ) Proibir completamente o uso de IA
+
+---
+
+## BLOCO 6: EXPERIÊNCIAS E PERCEPÇÕES ABERTAS
+
+### 38. Descreva uma situação em que você acredita que a IA foi utilizada para tomar uma decisão que te afetou (pode ser positiva ou negativa)
+[Caixa de texto aberta]
+
+### 39. Qual é a sua maior preocupação em relação ao avanço da Inteligência Artificial?
+[Caixa de texto aberta]
+
+### 40. Há algo mais que você gostaria de compartilhar sobre suas percepções sobre IA?
+[Caixa de texto aberta - opcional]
+
+---
+
+## INTERVENÇÃO EDUCATIVA
+
+**Agora você visualizará um infográfico educativo sobre Inteligência Artificial. Por favor, leia com atenção.**
+
+[INFOGRÁFICO INTERATIVO]
+
+---
+
+## PÓS-TESTE
+
+**Instruções:** Com base no infográfico que você acabou de ver, responda às questões abaixo.
+
+### 41. Segundo o infográfico, em quais situações cotidianas a IA pode estar tomando decisões por você?
+( ) Apenas em smartphones
+( ) Em sistemas de saúde, educação, crédito, recrutamento e redes sociais
+( ) Somente em carros autônomos
+( ) A IA não toma decisões, apenas sugere
+
+### 42. O que é viés algorítmico?
+( ) Um erro de programação aleatório
+( ) Discriminações sistemáticas incorporadas em sistemas de IA
+( ) Uma vantagem dos sistemas automatizados
+( ) Um tipo de vírus de computador
+
+### 43. Qual foi um dos casos reais de discriminação mencionados?
+( ) IA que recomenda músicas
+( ) Sistema COMPAS com viés racial em avaliação de risco criminal
+( ) Assistente virtual que conta piadas
+( ) Aplicativo de entrega de comida
+
+### 44. O que são deepfakes?
+( ) Notícias falsas em geral
+( ) Vídeos/áudios manipulados por IA para parecerem reais
+( ) Fotos antigas em preto e branco
+( ) Mensagens de spam
+
+### 45. Segundo o infográfico, o que é importante para uso ético de IA?
+( ) Apenas ter a tecnologia mais avançada
+( ) Transparência, regulamentação e participação pública
+( ) Deixar tudo nas mãos das empresas
+( ) Não usar IA de forma alguma
+
+---
+
+## FINALIZAÇÃO
+
+Obrigado por participar desta pesquisa!
+
+Você receberá um relatório com os principais resultados em seu e-mail (opcional).
+
+Deseja receber o relatório de devolutiva?
+( ) Sim - Email: _______________
+( ) Não
+
+**Seus dados serão mantidos confidenciais conforme descrito no TCLE.**
+
+---
+
+**Tempo estimado de conclusão:** 10-15 minutos
+**Contato:** [email@instituicao.edu.br]
+**Comitê de Ética:** [cep@instituicao.edu.br]
+
+© 2026 - Pesquisa sobre Percepção de IA
